@@ -30,7 +30,7 @@ if (sketchbookRoot && sketchbook?.carousel?.length) {
     <div class="artwork-viewer" hidden>
       <div class="viewer-backdrop" data-viewer-close></div>
       <section class="viewer-dialog" role="dialog" aria-modal="true" aria-label="Artwork viewer">
-        <button class="viewer-close" type="button" aria-label="Close artwork viewer">×</button>
+        <button class="viewer-close" type="button" aria-label="Close artwork viewer"><svg class="viewer-close-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m4 4 8 8M12 4l-8 8" /></svg></button>
         <button class="viewer-arrow viewer-previous" type="button" aria-label="Previous drawing">←</button>
         <figure class="viewer-figure"><img class="viewer-image" alt=""><figcaption class="viewer-caption">Selected drawing</figcaption></figure>
         <button class="viewer-arrow viewer-next" type="button" aria-label="Next drawing">→</button>
